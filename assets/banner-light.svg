@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="foreign99 — Tech-focused generalist in AI, development, and data science">
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+
+  <!-- Left column: identity & positioning -->
+  <text x="56" y="74" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4">PRODUCTION &amp; DEMAND PLANNING · AI · DEV</text>
+  <text x="56" y="128" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">@foreign99</text>
+  <text x="56" y="166" fill="#32383f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Tech-focused generalist building at the intersection of</text>
+  <text x="56" y="192" fill="#32383f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">AI, software development, and applied data science.</text>
+  <text x="56" y="236" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Naturipe Farms · Forecasting Models · Agentic Data Apps · Open Source</text>
+
+  <!-- Right visual motif: time-series actuals + forecast with 95% confidence interval -->
+  <g>
+    <!-- Chart labels -->
+    <text x="748" y="54" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2">ACTUALS</text>
+    <text x="1136" y="54" text-anchor="end" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2">FORECAST · 95% CI</text>
+
+    <!-- Gridlines -->
+    <line x1="748" y1="80" x2="1136" y2="80" stroke="#e6ebf1" stroke-width="1" />
+    <line x1="748" y1="122" x2="1136" y2="122" stroke="#e6ebf1" stroke-width="1" />
+    <line x1="748" y1="164" x2="1136" y2="164" stroke="#e6ebf1" stroke-width="1" />
+    <line x1="748" y1="206" x2="1136" y2="206" stroke="#d0d7de" stroke-width="1.2" />
+
+    <line x1="816" y1="68" x2="816" y2="206" stroke="#e6ebf1" stroke-width="1" />
+    <line x1="885" y1="68" x2="885" y2="206" stroke="#e6ebf1" stroke-width="1" />
+    <line x1="1024" y1="68" x2="1024" y2="206" stroke="#e6ebf1" stroke-width="1" />
+    <line x1="1093" y1="68" x2="1093" y2="206" stroke="#e6ebf1" stroke-width="1" />
+
+    <!-- Forecast horizon marker -->
+    <line x1="955" y1="64" x2="955" y2="206" stroke="#afb8c1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+    <!-- 95% Confidence interval band -->
+    <polygon points="955,134 1000,112 1045,96 1091,82 1134,68 1134,132 1091,138 1045,142 1000,142 955,134" fill="#1a7f37" fill-opacity="0.12" />
+
+    <!-- Historical actuals series -->
+    <polyline points="756,184 796,166 836,174 876,148 916,154 955,134" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Forecast curve -->
+    <polyline points="955,134 1000,127 1045,119 1091,110 1134,100" fill="none" stroke="#1a7f37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Data points: actuals -->
+    <circle cx="756" cy="184" r="3.5" fill="#0969da" />
+    <circle cx="796" cy="166" r="3.5" fill="#0969da" />
+    <circle cx="836" cy="174" r="3.5" fill="#0969da" />
+    <circle cx="876" cy="148" r="3.5" fill="#0969da" />
+    <circle cx="916" cy="154" r="3.5" fill="#0969da" />
+
+    <!-- Horizon transition node -->
+    <circle cx="955" cy="134" r="4.5" fill="#f6f8fa" stroke="#0969da" stroke-width="2.5" />
+
+    <!-- Data points: forecast -->
+    <circle cx="1000" cy="127" r="3.5" fill="#1a7f37" />
+    <circle cx="1045" cy="119" r="3.5" fill="#1a7f37" />
+    <circle cx="1091" cy="110" r="3.5" fill="#1a7f37" />
+    <circle cx="1134" cy="100" r="4" fill="#1a7f37" />
+  </g>
+</svg>
