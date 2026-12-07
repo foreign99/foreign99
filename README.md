@@ -10,6 +10,8 @@ I'm a **Production & Demand Planning Analyst at Naturipe Farms**, combining **cl
 
 As a tech-focused generalist across AI, software development, and data science, I focus on turning forecasting models and SQL/Python workflows into internal tools that planning and operations teams actually use every day.
 
+Off the clock, I'm an average poker player who enjoys playing poker in my free time.
+
 ## Featured Open Source
 
 ### [PDF Libre](https://github.com/foreign99/pdf-libre) &nbsp;·&nbsp; `MIT` &nbsp;·&nbsp; `100% Client-Side` &nbsp;·&nbsp; `Agentic Development`
