@@ -29,7 +29,8 @@ A fast, open-source, in-browser PDF editor, signer, converter, and compressor—
 ![Power BI](https://img.shields.io/badge/Power_BI-B45309?style=flat-square)
 ![Classic & ML Forecasting](https://img.shields.io/badge/Classic_%26_ML_Forecasting-238636?style=flat-square)
 ![Agentic AI Development](https://img.shields.io/badge/Agentic_AI_Development-6e40c9?style=flat-square)
+![Business Process Automation](https://img.shields.io/badge/Business_Process_Automation-475569?style=flat-square)
 
 - **Data, BI & Forecasting:** Python, SQL, Snowflake, Microsoft Fabric, and Power BI powering classic time-series and ML demand/production models and reporting.
-- **In-House Data Apps:** Using agentic AI workflows to rapidly design, test, and ship internal planning tools.
+- **In-House Data Apps & Automation:** Building internal planning tools with agentic AI workflows and automating repetitive business processes across reporting and operations.
 - **Open Source:** Building practical, privacy-first browser software like [PDF Libre](https://github.com/foreign99/pdf-libre).
