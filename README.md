@@ -22,6 +22,14 @@ A fast, open-source, in-browser PDF editor, signer, converter, and compressor—
 - **Convert & Compress:** Turn images into PDFs or export pages to PNG/JPG (bundled as `.zip` for multi-page docs), reorder/rotate/extract pages, and shrink files across three compression modes.
 - **Local-First Privacy:** Runs entirely inside a browser Web Worker with strict Content Security Policy isolation so private documents never leave your device.
 
+### [Open GTO](https://github.com/foreign99/open-gto) &nbsp;·&nbsp; `AGPL-3.0` &nbsp;·&nbsp; `In-Browser WASM Solver` &nbsp;·&nbsp; `Agentic Development`
+
+A free, open-source, browser-only GTO poker study tool for **6-max & 9-max** No-Limit Hold'em across **Cash (100bb)** and **MTT ChipEV (40bb & 20bb)**—strictly off-table, with zero overlays or hand importers.
+
+- **Preflop & Postflop Explorer:** 13×13 range matrices with simplified views, plain-English action summaries, hand-group breakdowns, and lazy-loaded turn runouts.
+- **Hybrid Solver Architecture:** Offline Rust batch solves compressed into compact `OGTO v1` binary chunks (~2–5 KB Brotli) paired with live in-browser WebAssembly river solving (multi-threaded with automatic single-thread fallback).
+- **Open & Transparent:** Built on pinned open-source solver engines (`postflop-solver` / `wasm-postflop`) with documented exploitability benchmarks and calibration reports.
+
 ## Core Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffffff)
@@ -35,4 +43,4 @@ A fast, open-source, in-browser PDF editor, signer, converter, and compressor—
 
 - **Data, BI & Forecasting:** Python, SQL, Snowflake, Microsoft Fabric, and Power BI powering classic time-series and ML demand/production models and reporting.
 - **In-House Data Apps & Automation:** Building internal planning tools with agentic AI workflows and automating repetitive business processes across reporting and operations.
-- **Open Source:** Building practical, privacy-first browser software like [PDF Libre](https://github.com/foreign99/pdf-libre).
+- **Open Source:** Building practical, local-first browser software like [PDF Libre](https://github.com/foreign99/pdf-libre) and [Open GTO](https://github.com/foreign99/open-gto).
