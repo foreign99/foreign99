@@ -22,13 +22,17 @@ A fast, open-source, in-browser PDF editor, signer, converter, and compressor—
 - **Convert & Compress:** Turn images into PDFs or export pages to PNG/JPG (bundled as `.zip` for multi-page docs), reorder/rotate/extract pages, and shrink files across three compression modes.
 - **Local-First Privacy:** Runs entirely inside a browser Web Worker with strict Content Security Policy isolation so private documents never leave your device.
 
-### [Open GTO](https://github.com/foreign99/open-gto) &nbsp;·&nbsp; `AGPL-3.0` &nbsp;·&nbsp; `In-Browser WASM Solver` &nbsp;·&nbsp; `Agentic Development`
+### [GTO Libre](https://github.com/foreign99/open-gto) &nbsp;·&nbsp; `AGPL-3.0` &nbsp;·&nbsp; `In-Browser WASM Solver` &nbsp;·&nbsp; `Agentic Development`
 
-A free, open-source, browser-only GTO poker study tool for **6-max & 9-max** No-Limit Hold'em across **Cash (100bb)** and **MTT ChipEV (40bb & 20bb)**—strictly off-table, with zero overlays or hand importers.
+<img alt="GTO Libre. A six-player poker table shows the share of hands raised from each seat, beside a 13 by 13 chart of starting hands with the ones the button raises in red." src="./assets/gto-libre.webp" width="100%" />
 
-- **Preflop & Postflop Explorer:** 13×13 range matrices with simplified views, plain-English action summaries, hand-group breakdowns, and lazy-loaded turn runouts.
-- **Hybrid Solver Architecture:** Offline Rust batch solves compressed into compact `OGTO v1` binary chunks (~2–5 KB Brotli) paired with live in-browser WebAssembly river solving (multi-threaded with automatic single-thread fallback).
-- **Open & Transparent:** Built on pinned open-source solver engines (`postflop-solver` / `wasm-postflop`) with documented exploitability benchmarks and calibration reports.
+A free poker study tool for beginners. It shows which hands to raise from each seat at **six-player and nine-player** No-Limit Hold'em cash tables (100 big blinds), then drills you on them as often as you like. It is for study away from the table: no overlays and no hand importers.
+
+- **Learn:** opening charts for every seat as a 13×13 grid, with a plain-English reason for each hand.
+- **Practise:** a 20-hand drill graded against the solver, with your missed hands set aside to play again.
+- **Explore (preview):** flop, turn and river spots solved ahead of time, with the river solved live in your browser through WebAssembly.
+
+In development: the charts in the screenshot are placeholders until the real solves finish. The repository is still named `open-gto`.
 
 ## Core Stack
 
@@ -43,4 +47,4 @@ A free, open-source, browser-only GTO poker study tool for **6-max & 9-max** No-
 
 - **Data, BI & Forecasting:** Python, SQL, Snowflake, Microsoft Fabric, and Power BI powering classic time-series and ML demand/production models and reporting.
 - **In-House Data Apps & Automation:** Building internal planning tools with agentic AI workflows and automating repetitive business processes across reporting and operations.
-- **Open Source:** Building practical, local-first browser software like [PDF Libre](https://github.com/foreign99/pdf-libre) and [Open GTO](https://github.com/foreign99/open-gto).
+- **Open Source:** Building practical, local-first browser software like [PDF Libre](https://github.com/foreign99/pdf-libre) and [GTO Libre](https://github.com/foreign99/open-gto).
