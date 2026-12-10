@@ -54,7 +54,7 @@ Everything runs in the browser, and progress and saved hands stay on your device
 | Screen | What it does |
 | --- | --- |
 | Opening charts | Which hands to raise when everyone before you has folded. Six-player tables at three raise sizes (2, 2.5 and 3 big blinds) and nine-player tables at 2.5 big blinds. |
-| Charts after a raise | Fold, call or re-raise when someone raised before you, when you raised and got re-raised, and when you face an all-in four-bet. Six-player tables, first raise to 2.5 big blinds. |
+| Charts after a raise | Fold, call or re-raise when someone raised before you, and when you raised and got re-raised. Six-player tables, first raise to 2.5 big blinds. |
 | Preflop library | Choose each seat's action in turn and the next seat's chart appears, so you can follow one hand around the table. |
 | Start from the basics | Two interactive lessons: the seats, and how to read a chart. |
 | Common spots | Eight situations after the flop that come up again and again, such as top pair on a dry board or a flush draw facing a bet. You pick an action, then see what the solve does. |
